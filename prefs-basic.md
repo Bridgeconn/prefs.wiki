@@ -17,7 +17,7 @@ set of `key: key, val: values, backendfn: custom or "localStorageConfig/fsConfig
   maxSize: "5MB",
  } ``
 
-* We are just making use three storage method for demonstration ie, localStorage, localforage(package that uses indexed db), filesystem
+* We are just making use of three storage method for demonstration ie, `localStorage, localforage(package that uses indexed db), filesystem`
 * `useSavetofile` is an example hook which saves the field values, keys on every change of values
 and retains the initial value on refresh
 * `useValidator` hook can be a basic backend validator 
