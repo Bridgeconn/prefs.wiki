@@ -1,4 +1,4 @@
-### Developer Expectation from RCL
+### Developer Expectation worked for RCL (23 Nov 2020)
 * The `prefs-rcl` should receive a set of UI validated fields(name, email, password, settings...)
 * And the received fields should go through some basic validations
 * Store the values inside a specific backend (browser index, localstorage and cloud, etc..)
