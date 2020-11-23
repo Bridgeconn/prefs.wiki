@@ -1,11 +1,12 @@
-### Developer Expectation worked on for RCL (23 Nov 2020)
+### Developer Expectation for RCL
+(worked on till 23 Nov 2020)
 * The `prefs-rcl` should receive a set of UI validated fields(name, email, password, settings...)
 * And the received fields should go through some basic validations
 * Store the values inside a specific backend (browser index, localstorage and cloud, etc..)
 * Values should be retained on every refresh or restart
 * As a developer I should be able to pass in the backend functionalities to prefs-rcl.
 
-### Code Design (23 Nov 2020)
+### Code Design
 * `useWritetoFile` is a hook that can get a set of values and function
 * `useWritetoFile` hook can also take custom backend function code along with 
 set of `key: key, val: values, backendfn: custom or "localStorageConfig/fsConfig", tag: "signup"`
